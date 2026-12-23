@@ -1,5 +1,7 @@
 # ProtoPirate
 
+> ***Protocols Were Made to Be Understood.***
+
 [![CI](https://github.com/G4MEOVER18/ProtoPirate/actions/workflows/flipper-fap.yml/badge.svg)](https://github.com/G4MEOVER18/ProtoPirate/actions/workflows/flipper-fap.yml)
 
 > Flipper Zero FAP · Car key fob RF decoder, analyzer & emulator for Sub-GHz
@@ -13,6 +15,8 @@
 ---
 
 ## Übersicht
+
+> *Navigate the Uncharted Signal.*
 
 ProtoPirate dekodiert, analysiert und emuliert Automotive Sub-GHz Signale von Fahrzeugschlüsseln (Keyfobs). Die App unterstützt 27+ Protokollfamilien über AM- und FM-Modulation.
 
@@ -148,3 +152,7 @@ BTC: 39vZWmnUwDReQ15BwqQXzyqVQ6U8LardEf
 ---
 
 *Teil der G4MEOVER Security Toolchain · [github.com/G4MEOVER18](https://github.com/G4MEOVER18)*
+
+---
+
+<p align="center"><em>The Cartographer of Digital Seas.</em></p>
