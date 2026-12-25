@@ -82,16 +82,7 @@ ProtoPirate dekodiert, analysiert und emuliert Automotive Sub-GHz Signale von Fa
 ## Installation
 
 ### Option A — Direkt auf SD-Karte
-1. `protopirate.fap` aus dem [Release](https://github.com/G4MEOVER18/ProtoPirate/releases/latest) herunterladen
-2. Auf SD-Karte nach `/apps/Sub-GHz/protopirate.fap` kopieren
-3. Flipper → Apps → Sub-GHz → ProtoPirate
-
-### Option B — ufbt bauen
-```bash
-ufbt
-# Direkt deployen:
-ufbt launch
-```
+1. `protopirate.fap` please manuali compile repo with https://joelewis012.github.io/flipper-fap-actions/
 
 ---
 
